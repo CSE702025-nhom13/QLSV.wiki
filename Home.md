@@ -2,4 +2,4 @@
 ## Nội dung: Xây dựng ứng dụng quản lý sinh viên
 ## Thành viên
 ### 1. Nguyễn Danh Quang MSV: 23010230
-![qqq](https://drive.google.com/file/d/1UebnOD2cragNAfdH5wk_Hggia6iJAPji/view?usp=sharing)
+![z6600033283419_cfd3997c8ab2390aa65fd351c8967d28](https://github.com/user-attachments/assets/4a1ffbb3-cc9a-411c-8495-455ced45f815)
