@@ -5,7 +5,7 @@
 ### 3. Vũ Minh Nguyệt MSV: 23010129
 # Nội dung: Xây dựng ứng dụng quản lý sinh viên
 ## Giới thiệu
-### Dự án quản lý sinh viên giúp cho việc kiểm soát dữ liệu sinh viên 1 cách hiệu quả và nhanh chóng.
+#### Dự án quản lý sinh viên giúp cho việc kiểm soát dữ liệu sinh viên 1 cách hiệu quả và nhanh chóng.
 ## Yêu cầu:
 #### Quản lý thông tin sinh viên
 #### Thêm, sửa, xóa sinh viên
